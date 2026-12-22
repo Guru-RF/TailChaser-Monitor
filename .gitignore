@@ -8,3 +8,8 @@
 /tx-mon
 /tests/test
 __pycache__/
+
+# Keep unedited sessions and preliminary replays local.
+/recordings/*-full.cast
+/recordings/*-warmup.cast
+/recordings/*-highlights.html

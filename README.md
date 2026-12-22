@@ -5,6 +5,15 @@ It decodes Opus and measures each transmission under the callsign the reflector
 announces. Only matching talkers appear in the node table and event log. Nodes
 appear when heard, newest first. No sound card, speaker or microphone is needed.
 
+[![Live RMS and peak meters, node levels and clipping alerts as ON0GRC and ON0BRK alternate on TG 8](recordings/tx-mon-tg8.gif)](recordings/tx-mon-tg8.mp4?raw=true)
+
+Recorded on TG 8 with `./tx-mon 8 'ON0*'`. The replay skips long pauses and
+shows the terminal without radio audio.
+
+[1080p video (1:56)](recordings/tx-mon-tg8.mp4?raw=true) ·
+[Offline HTML replay](recordings/tx-mon-tg8.html?raw=true) ·
+[Asciinema recording](recordings/tx-mon-tg8.cast?raw=true)
+
 ## Build and try it
 
 On Debian or Raspberry Pi OS, install the build dependencies and run the offline demo.
