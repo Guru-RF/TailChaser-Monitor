@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Run tx-mon --config for guided setup and certificate approval.
+# For manual setup, copy to ~/.config/tx-mon.conf (mode 0600) or use -c.
+# Use a dedicated login that the reflector permits on the selected TG.
+[reflector]
+host = reflector.example.org
+port = 5300
+# Alternatively, replace host with the domain for DNS SRV lookup.
+# domain = be.svx.link
+
+callsign = ON0XXX-M
+email = sysop@example.org
+
+# Protocol 3 requests a certificate on first use and saves it under
+# ~/.local/state/tx-mon/CALLSIGN. To use an existing identity, set
+# the directory containing CALLSIGN.key, CALLSIGN.crt and ca-bundle.crt.
+# pki_dir = /path/to/monitor-pki
+verify_host = true
+
+# For a password login, uncomment auth_key and set the correct password.
+# auth_key = "your password"
+
+# Only enable this for a legacy plaintext v2 reflector. Requires auth_key.
+# protocol = 2

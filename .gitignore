@@ -1,0 +1,10 @@
+*.o
+*.d
+*.log
+*.conf
+*.key
+*.crt
+*.csr
+/tx-mon
+/tests/test
+__pycache__/

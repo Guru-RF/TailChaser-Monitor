@@ -1,0 +1,38 @@
+TailChaser Monitor (tx-mon)
+===========================
+
+Copyright (C) 2026 TailChaser Monitor contributors
+Licensed under GPL-3.0-or-later. See LICENSE.
+
+On 2026-12-22, the monitor incorporated code from TailChaser at d18734d.
+The files in src/tc/ include the speech detector and reflector helpers.
+Changes for tx-mon include a receive-only protocol subset, certificate
+enrollment and validation, and integration with the terminal event log.
+The original TailChaser credits follow.
+
+TailChaser — authors and participants
+=====================================
+
+TailChaser is free software under the GNU General Public License, version 3
+or (at your option) any later version — see LICENSE. Whoever passes it on,
+changed or not, passes on the source and this list with it.
+
+Author
+------
+Joeri Van Dooren (ON6URE) — RF.Guru
+
+Participants
+------------
+The sysops and stations of ON0ORA and ON0DEN, who ran it on the air first,
+keyed up on request and told us how it sounded.
+
+Manu (ON7FQ) — the carrier after the identification on a quiet channel
+(`[ident] hang_ms`).
+
+Add your name here with your first contribution.
+
+Built on the work of others
+---------------------------
+SvxLink / SvxReflector by Tobias Blomberg (SM0SVX) and contributors: TailChaser
+speaks their reflector and RemoteTrx protocols. No SvxLink code is included.
+Opus (Xiph.Org), OpenSSL, ALSA, libgpiod.
